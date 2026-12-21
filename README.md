@@ -2,7 +2,7 @@
   <img src="LOGO.svg" alt="WeightedFST.jl" width="716">
 </div>
 
-
+[![Build Status](https://github.com/sonosole/WeightedFST.jl/actions/workflows/CI.yml/badge.svg?branch=master)](https://github.com/sonosole/WeightedFST.jl/actions/workflows/CI.yml?query=branch%3A) [![Coverage](https://codecov.io/gh/sonosole/WeightedFST.jl/branch/master/graph/badge.svg)](https://codecov.io/gh/sonosole/WeightedFST.jl)
 
 # Installation 💾
 
