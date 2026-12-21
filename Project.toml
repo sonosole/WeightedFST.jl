@@ -1,4 +1,21 @@
 name = "WeightedFST"
 uuid = "b930413d-edac-4649-8048-aaa49118e225"
+authors = ["Sole sonosole@163.com>"]
 version = "0.1.0"
-authors = ["Sole <30993566+sonosole@users.noreply.github.com>"]
+
+[compat]
+julia = "1.10"
+
+
+[deps]
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+Dioids = "899709ea-2d94-454e-b877-571333ff5bfa"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+
+
+[targets]
+test = ["Test", "Dioids", "Random"]

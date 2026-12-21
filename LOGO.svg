@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="850" height="135" viewBox="5 44 850 135"
+     role="img" aria-labelledby="title desc">
+  <title id="title">WeightedFST.jl</title>
+  <desc id="desc">Compact DioidsGEMM.jl repository icon with two raised eyes around a corner bracket.</desc>
+
+  <text x="16" y="143"
+        font-family="Latin Modern Roman, CMU Serif, Computer Modern Serif, Times New Roman, Liberation Serif, DejaVu Serif, Noto Color Emoji, Apple Color Emoji, Segoe UI Emoji, serif"
+        font-size="88" font-weight="700" letter-spacing="-2"
+        text-rendering="geometricPrecision">
+    <tspan fill="RoyalBlue">Weighted</tspan><tspan fill="Orange">FST.jl </tspan><tspan fill="purple" dx="-2"><tspan font-size="44" dy="-35">👁</tspan><tspan font-family="DejaVu Sans Mono, Noto Sans Math, Linux Libertine O, monospace" font-size="90" dy="35">⎣</tspan><tspan font-size="44" dy="-35" dx="-11">👁</tspan></tspan>
+  </text>
+</svg>
